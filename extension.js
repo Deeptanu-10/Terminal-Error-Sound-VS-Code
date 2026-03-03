@@ -10,7 +10,9 @@ function activate(context) {
         console.log("📦 Terminal command detected");
         const exitCode = event.execution.exitCode;
         console.log("🔢 Exit Code:", exitCode);
-        if (exitCode !== 0 || exitCode === undefined) {
+        console.log("event.exitCode:", event.exitCode);
+        console.log("event.execution.exitCode:", event.execution.exitCode);
+        if (event.exitCode !== 0) {
             console.log("❌ Command FAILED");
             const now = Date.now();
             // Prevent sound spam (1.5 second debounce)
