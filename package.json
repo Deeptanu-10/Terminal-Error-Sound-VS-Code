@@ -1,0 +1,36 @@
+{
+  "name": "nico-robin",
+  "displayName": "NicoRobin10",
+  "description": "Plays a sound whenever a terminal command fails.",
+  "version": "0.0.2",
+  "publisher": "NicoRobin10",
+  "icon": "Doakes.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "terminal",
+    "error",
+    "sound",
+    "alert",
+    "notification"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Deeptanu-10/Terminal-Error-Sound-VS-Code"
+  },
+  "scripts": {
+    "lint": "echo \"No lint configured\"",
+    "test": "echo \"No tests specified\""
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
